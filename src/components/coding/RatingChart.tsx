@@ -17,11 +17,11 @@ interface SanitizedPoint extends RatingPoint {
 }
 
 const SVG_WIDTH = 640;
-const SVG_HEIGHT = 220;
-const PAD_LEFT = 46;
-const PAD_RIGHT = 20;
-const PAD_TOP = 20;
-const PAD_BOTTOM = 28;
+const SVG_HEIGHT = 148;
+const PAD_LEFT = 42;
+const PAD_RIGHT = 16;
+const PAD_TOP = 14;
+const PAD_BOTTOM = 22;
 const PLOT_W = SVG_WIDTH - PAD_LEFT - PAD_RIGHT;
 const PLOT_H = SVG_HEIGHT - PAD_TOP - PAD_BOTTOM;
 
@@ -100,8 +100,7 @@ export function RatingChart({ history, currentRating, maxRating }: RatingChartPr
           <span className={styles.chartMeta}>0 rated contests in snapshot</span>
         </div>
         <p className={styles.emptyText}>
-          Contest rating progression is unavailable in this snapshot. Run a live sync or open the
-          Codeforces profile directly to view rated contest history.
+          Contest rating progression is unavailable in this snapshot.
         </p>
       </div>
     );
@@ -145,10 +144,10 @@ export function RatingChart({ history, currentRating, maxRating }: RatingChartPr
     <figure className={styles.figure}>
       <div className={styles.topBar}>
         <div>
-          <h3 className={styles.chartTitle}>Codeforces Rating Progression</h3>
+          <h4 className={styles.chartTitle}>Rating Progression</h4>
           <p className={styles.chartSub}>
-            Chronological across {points.length} rated contest{points.length === 1 ? '' : 's'} ·
-            Current {currentRating} / Peak {maxRating}
+            {points.length} contest{points.length === 1 ? '' : 's'} · Current {currentRating} ·
+            Peak {maxRating}
           </p>
         </div>
 

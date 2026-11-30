@@ -113,8 +113,10 @@ export function useCodingStats(): UseCodingStatsState {
     };
   }, []);
 
+  const isCoolingDown = cooldownRemaining > 0;
+
   useEffect(() => {
-    if (cooldownRemaining <= 0) {
+    if (!isCoolingDown) {
       return undefined;
     }
 
@@ -123,7 +125,7 @@ export function useCodingStats(): UseCodingStatsState {
     }, 1000);
 
     return () => window.clearInterval(timer);
-  }, [cooldownRemaining]);
+  }, [isCoolingDown]);
 
   const triggerRefresh = useCallback(async () => {
     if (refreshingRef.current || cooldownRemaining > 0) {

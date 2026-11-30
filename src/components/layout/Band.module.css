@@ -24,6 +24,7 @@
   --surface-fg: var(--color-text);
   --surface-muted: var(--color-text-muted);
   --surface-line: var(--color-line-dark);
+  --surface-focus: var(--color-accent);
 }
 
 .panel {
@@ -31,6 +32,7 @@
   --surface-fg: var(--color-text);
   --surface-muted: var(--color-text-muted);
   --surface-line: var(--color-line-dark);
+  --surface-focus: var(--color-accent);
 }
 
 .paper {
@@ -38,6 +40,7 @@
   --surface-fg: var(--color-ink-text);
   --surface-muted: var(--color-ink-muted);
   --surface-line: var(--color-line-light);
+  --surface-focus: var(--color-ink-text);
 }
 
 .paperMuted {
@@ -45,4 +48,5 @@
   --surface-fg: var(--color-ink-text);
   --surface-muted: var(--color-ink-muted);
   --surface-line: var(--color-line-light);
+  --surface-focus: var(--color-ink-text);
 }

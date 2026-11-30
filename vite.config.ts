@@ -8,4 +8,12 @@ export default defineConfig({
       localsConvention: 'camelCase',
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        notFound: '404.html',
+      },
+    },
+  },
 });

@@ -208,7 +208,7 @@ export function Navigation({ items = DEFAULT_NAV_ITEMS }: NavigationProps) {
               </nav>
             </div>
 
-            <p className={styles.drawerFooter}>parth.zya.me · Engineering Archive</p>
+            <p className={styles.drawerFooter}>parthmane.cv · Engineering Archive</p>
           </div>
         </>
       ) : null}

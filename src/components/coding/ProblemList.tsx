@@ -29,11 +29,11 @@ export function ProblemList({ problems }: ProblemListProps) {
 
   return (
     <div className={styles.wrapper}>
-      <h3 className={styles.heading}>Recent Accepted Problems</h3>
+      <h4 className={styles.heading}>Recent Accepted</h4>
 
       {visible.length === 0 ? (
         <p className={styles.empty}>
-          Recent accepted problems appear when cached or live Codeforces submission history is loaded.
+          Recent solves appear when cached or live Codeforces submission history is loaded.
         </p>
       ) : (
         <ul className={styles.list}>
@@ -49,7 +49,7 @@ export function ProblemList({ problems }: ProblemListProps) {
                   rel="noopener noreferrer"
                   className={styles.titleLink}
                 >
-                  <span>{problem.name}</span>
+                  <span className={styles.titleText}>{problem.name}</span>
                   <span aria-hidden="true">↗</span>
                 </a>
               </div>
@@ -58,7 +58,6 @@ export function ProblemList({ problems }: ProblemListProps) {
                 {typeof problem.rating === 'number' ? (
                   <span className={`${styles.rating} tabular-nums`}>*{problem.rating}</span>
                 ) : null}
-                <span className={styles.language}>{problem.language}</span>
                 <time dateTime={problem.solvedAtIso} className={styles.date}>
                   {formatProblemDate(problem.solvedAtIso)}
                 </time>

@@ -76,7 +76,7 @@ ol {
 }
 
 :focus-visible {
-  outline: var(--focus-ring);
+  outline: 2px solid var(--surface-focus, var(--color-accent));
   outline-offset: var(--focus-offset);
 }
 

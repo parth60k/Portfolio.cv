@@ -7,7 +7,7 @@ export const profile: ProfileData = {
   summary:
     'Computer Science undergraduate interested in backend systems, full-stack development, and building useful products.',
   location: 'Pune, India',
-  domain: 'parth.zya.me',
+  domain: 'parthmane.cv',
   email: 'parthmane140@gmail.com',
   socials: [
     { label: 'GitHub', url: 'https://github.com/parth60k' },

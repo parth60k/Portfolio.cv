@@ -32,7 +32,7 @@ export function SelectedWorkSection({ projects }: SelectedWorkSectionProps) {
               </h2>
               <p className={styles.subcopy}>
                 Verified full-stack builds and hackathon prototypes with documented scope, stack,
-                and individual contributions. Private repositories are kept unexposed.
+                and individual contributions.
               </p>
             </div>
           </div>
