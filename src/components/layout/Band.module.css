@@ -1,0 +1,48 @@
+.band {
+  position: relative;
+  width: 100%;
+  background-color: var(--surface-bg);
+  color: var(--surface-fg);
+  padding-block: var(--section-y);
+  border-top: 1px solid var(--surface-line);
+}
+
+.bandFirst {
+  border-top: 0;
+}
+
+.compact {
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.flush {
+  padding-block: 0;
+}
+
+.ink {
+  --surface-bg: var(--color-ink);
+  --surface-fg: var(--color-text);
+  --surface-muted: var(--color-text-muted);
+  --surface-line: var(--color-line-dark);
+}
+
+.panel {
+  --surface-bg: var(--color-panel);
+  --surface-fg: var(--color-text);
+  --surface-muted: var(--color-text-muted);
+  --surface-line: var(--color-line-dark);
+}
+
+.paper {
+  --surface-bg: var(--color-paper);
+  --surface-fg: var(--color-ink-text);
+  --surface-muted: var(--color-ink-muted);
+  --surface-line: var(--color-line-light);
+}
+
+.paperMuted {
+  --surface-bg: var(--color-paper-muted);
+  --surface-fg: var(--color-ink-text);
+  --surface-muted: var(--color-ink-muted);
+  --surface-line: var(--color-line-light);
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/coding-stats.ts": {
+      "maxDuration": 60
+    },
+    "api/coding-stats/refresh.ts": {
+      "maxDuration": 60
+    },
+    "api/cron/sync-coding-stats.ts": {
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/sync-coding-stats",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}
